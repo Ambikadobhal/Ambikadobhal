@@ -1,4 +1,4 @@
-# Ambika Dobhal
+# Ambika 
 Aspiring Web Developer ||
 Open Source Contributor
 
